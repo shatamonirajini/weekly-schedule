@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Schedule</title>
+
+<style>
+    body {
+        background: white;
+        font-family: Arial, sans-serif;
+        padding: 30px;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 40px;
+        font-weight: 700;
+        color: #1c2c4c;
+        font-family:'pacifico',cursive;
+    }
+
+    
+
+    .schedule-container {
+        width: 90%;
+        margin: auto;
+        margin-top: 20px;
+    }
+
+    /* Grid layout: 6 columns (Time + Mon–Fri) */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .header {
+        background: #ffd6e8;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border-radius: 12px;
+        font-size: 16px;
+    }
+
+    .yellow-header {
+        background: #ffeaa7;
+    }
+
+    .pink-header {
+        background: #ffb0d7;
+    }
+
+    .time-box {
+        padding: 10px;
+        font-weight: bold;
+        text-align: center;
+        background: #dff6ff;
+        border-radius: 12px;
+    }
+
+    .pink-cell {
+        background: #ffd7ef;
+        height: 35px;
+        border-radius: 12px;
+        text-align: center;
+    }
+
+    .yellow-cell {
+        background: #fff4b8;
+        height: 35px;
+        border-radius: 12px;
+         text-align: center;
+    }
+
+    .note-box {
+        margin-top: 20px;
+        width: 100%;
+        height: 40px;
+        background: #c7efff;
+        border-radius: 10px;
+        padding: 10px;
+        font-weight: bold;
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1> Weekly schedule </h1>
+
+<div class="schedule-container">
+
+    
+    <div class="grid">
+        <div></div>
+        <div class="header pink-header">Monday</div>
+        <div class="header yellow-header">Tuesday</div>
+        <div class="header pink-header">Wednesday</div>
+        <div class="header yellow-header">Thursday</div>
+        <div class="header pink-header">Friday</div>
+
+        
+        <div class="time-box">08:00</div>
+        <div class="pink-cell">English</div>
+        <div class="yellow-cell">Maths</div>
+        <div class="pink-cell">Hindi</div>
+        <div class="yellow-cell">Games</div>
+        <div class="pink-cell">Science</div>
+
+        <div class="time-box">09:00</div>
+        <div class="pink-cell">Hindi</div>
+        <div class="yellow-cell">English</div>
+        <div class="pink-cell">Maths</div>
+        <div class="yellow-cell">Science</div>
+        <div class="pink-cell">Telugu</div>
+
+        <div class="time-box">10:00</div>
+        <div class="pink-cell">Maths</div>
+        <div class="yellow-cell">English</div>
+        <div class="pink-cell">Games</div>
+        <div class="yellow-cell">Hindi</div>
+        <div class="pink-cell">Science</div>
+
+        <div class="time-box">11:00</div>
+        <div class="pink-cell">Maths</div>
+        <div class="yellow-cell">Science</div>
+        <div class="pink-cell">English</div>
+        <div class="yellow-cell">Telugu</div>
+        <div class="pink-cell">Hindi</div>
+
+        <div class="time-box">12:00</div>
+        <div class="pink-cell">Maths</div>
+        <div class="yellow-cell">Science</div>
+        <div class="pink-cell">English</div>
+        <div class="yellow-cell">Games</div>
+        <div class="pink-cell">Hindi</div>
+
+        <div class="time-box">13:00</div>
+        <div class="pink-cell">Science</div>
+        <div class="yellow-cell">Maths</div>
+        <div class="pink-cell">Hindi</div>
+        <div class="yellow-cell">English</div>
+        <div class="pink-cell">Telugu</div>
+
+        <div class="time-box">14:00</div>
+        <div class="pink-cell">Maths</div>
+        <div class="yellow-cell">Hindi</div>
+        <div class="pink-cell">Science</div>
+        <div class="yellow-cell">Telugu</div>
+        <div class="pink-cell">English</div>
+
+        <div class="time-box">15:00</div>
+        <div class="pink-cell">Maths</div>
+        <div class="yellow-cell">Hindi</div>
+        <div class="pink-cell">English</div>
+        <div class="yellow-cell">Maths</div>
+        <div class="pink-cell">Science</div>
+
+        <div class="time-box">16:00</div>
+        <div class="pink-cell">Telugu</div>
+        <div class="yellow-cell">Games</div>
+        <div class="pink-cell">Maths</div>
+        <div class="yellow-cell">Science</div>
+        <div class="pink-cell">English</div>
+    </div>
+
+    <!-- Note Box -->
+    <div class="note-box">Note:</div>
+
+</div>
+
+</body>
+</html>
